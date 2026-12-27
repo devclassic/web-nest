@@ -24,6 +24,6 @@ export class UsersController {
   async init() {
     await fse.mkdirs(join(process.cwd(), 'data'))
     await this.knex.migrate.latest()
-    return result(200, '初始化数据库成功')
+    return result(200, '初始化成功')
   }
 }
